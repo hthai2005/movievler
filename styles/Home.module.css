@@ -1,0 +1,15 @@
+/* 
+  COPY-PASTE CSS CODE CỦA BẠN VÀO ĐÂY
+  Đây là CSS module cho trang Home
+  Sử dụng className={styles.tênClass} trong component
+*/
+
+.main {
+  min-height: 100vh;
+  padding: 0;
+}
+
+.container {
+  /* Thêm styles của bạn ở đây */
+}
+
